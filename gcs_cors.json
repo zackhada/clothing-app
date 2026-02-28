@@ -1,0 +1,18 @@
+[
+    {
+        "origin": [
+            "http://localhost:8081",
+            "http://localhost:3001"
+        ],
+        "method": [
+            "GET",
+            "HEAD",
+            "OPTIONS"
+        ],
+        "responseHeader": [
+            "Content-Type",
+            "Access-Control-Allow-Origin"
+        ],
+        "maxAgeSeconds": 3600
+    }
+]

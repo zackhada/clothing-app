@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "AI Virtual Try-On",
+    "slug": "ai-virtual-tryon",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.virtualtryon",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Upload your photo and clothing items for virtual try-on",
+        "NSCameraUsageDescription": "Take photos for virtual try-on"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.yourcompany.virtualtryon",
+      "permissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Upload your photo and clothing/accessories for AI virtual try-on"
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+node_modules/
+.expo/
+dist/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+
+# Database
+database.sqlite
+
+# Dataset symlink / data
+fashion_dataset
+
+# Model weights
+*.pt
+
+# Docker
+.dockerignore
